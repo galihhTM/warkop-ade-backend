@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_order_order_items",
+  "info": {
+    "displayName": "orderItem"
+  },
+  "options": {},
+  "attributes": {
+    "product_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "unit_price": {
+      "type": "decimal"
+    },
+    "quantity": {
+      "type": "integer"
+    },
+    "subtotal": {
+      "type": "decimal"
+    }
+  },
+  "config": {}
+}
